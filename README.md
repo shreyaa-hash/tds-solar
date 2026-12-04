@@ -1,16 +1,45 @@
-# React + Vite
+# TDS Solar — Solar Energy Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive solar-energy website built with React. The project presents solar products and company information through dedicated pages, animated sections, and reusable UI components.
 
-Currently, two official plugins are available:
+## Highlights
+- Home, company, partner, innovation, contact, products, and news pages.
+- Product-category and product-detail routes.
+- Responsive navigation and reusable header/footer components.
+- Motion effects and interactive visual elements.
+- Product and news content organized in project data modules.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React 19
+- Vite
+- React Router
+- Tailwind CSS
+- Framer Motion and GSAP
+- Lucide React
 
-## React Compiler
+## Live Website
+A Vercel deployment is configured for this repository: [tds-solar.vercel.app](https://tds-solar.vercel.app/). If the deployment is unavailable, run the project locally.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Locally
+```bash
+git clone https://github.com/shreyaa-hash/tds-solar.git
+cd tds-solar
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Create and preview a production build:
+```bash
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+- `src/pages/` — page-level views.
+- `src/components/` — reusable UI components.
+- `src/data/` — website content and product data.
+- `src/App.jsx` — routes and application shell.
+- `index.html` — Vite entry document.
+
+---
+Developed by **Shreya Gupta** · [GitHub](https://github.com/shreyaa-hash)
