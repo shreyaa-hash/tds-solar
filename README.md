@@ -1,5 +1,7 @@
 # TDS Solar — Solar Energy Website
 
+<p align="center"><a href="https://tds-solar.vercel.app/"><strong>🌐 Live Demo</strong></a> &nbsp;•&nbsp; <a href="https://github.com/shreyaa-hash/tds-solar"><strong>💻 Source Code</strong></a></p>
+
 A responsive solar-energy website built with React. The project presents solar products and company information through dedicated pages, animated sections, and reusable UI components.
 
 ## Highlights
